@@ -1,0 +1,67 @@
+---
+import TextSlot from "../components/TextSlot.astro";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout>
+  <div class="relative w-full max-w-4xl p-4 md:p-8 mb-4 sm:mb-12">
+    <main
+      class="relative bg-white/60 backdrop-blur-md rounded-3xl md:rounded-[3rem] p-6 sm:p-8 md:p-12 shadow-[0_0_40px_rgba(236,72,153,0.15)] border border-white/60 text-center space-y-6 z-10 mx-auto"
+    >
+      <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold text-pink-600 mb-4 drop-shadow-sm leading-tight">
+        Por último...
+      </h1>
+
+      <TextSlot>
+        <p class="text-left bg-pink-50/50 p-4 rounded-2xl">
+          Quiero que sepas que <span class="text-pink-600 font-bold">mi amor por ti es incondicional y eterno</span>. 
+          No importa lo que pase, siempre estaré a tu lado. Eres mi girasol, mi luz en los días oscuros, 
+          y siempre haré todo lo posible para verte feliz y segura. 
+          Porque es de esa forma que me haces sentir a mí también.
+        </p>
+
+        <p class="text-left bg-blue-50/50 p-4 rounded-2xl">
+          Mientras sigamos de la mano de Dios corazón, todo es ganancia y aprendizaje. 
+          Y no conozco a otra persona más cerca de Dios que tú. 
+          Confía en que Él tiene un plan perfecto para nosotros.
+          <span class="text-blue-500 font-bold">Te amo más de lo que las palabras pueden expresar</span>.
+        </p>
+
+         <p class="text-left bg-yellow-50/50 p-4 rounded-2xl border-2 border-yellow-200 border-dashed">
+          Sé que son palabras cortas y no logro expresar todo lo que quisiera decirte para ayudarte a estar mejor,
+          pero espero que nunca olvides que sin importar hora, día, lugar o circunstancia
+          siempre tendrás en mí a alguien que te ama incondicionalmente.
+        </p>
+      </TextSlot>
+
+      <div class="pt-8 animate-pulse">
+        <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 drop-shadow-md leading-tight">
+          TE ADORO MI PRINCESA
+        </h1>
+      </div>
+    </main>
+
+    <!-- Decoraciones -->
+    <!-- Girasol final -->
+    <img
+      transition:name="girasol"
+      src="/girasol.webp"
+      alt="Girasol"
+      class="absolute -bottom-4 left-0 sm:-bottom-8 sm:-left-4 md:-left-12 w-28 sm:w-40 md:w-56 drop-shadow-2xl rotate-[30deg] z-20 pointer-events-none"
+    />
+
+    <!-- Pompompurin celebrando -->
+    <img 
+      src="/Pompompurin-PNG-Picture.png" 
+      class="absolute -top-8 right-0 sm:-top-12 sm:-right-4 md:-right-16 w-24 sm:w-32 md:w-48 z-20 rotate-12 opacity-100 drop-shadow-lg animate-bounce duration-[4000ms] pointer-events-none"  
+      alt="Pompompurin"
+    />
+    
+    <!-- Hello Kitty asomada -->
+    <img 
+      src="/Cartoon-hello-kitty-clipart-PNG.png" 
+      class="absolute bottom-8 right-0 sm:bottom-20 sm:-right-4 md:-right-10 w-16 sm:w-24 opacity-70 rotate-[-15deg] pointer-events-none"
+      alt="Hello Kitty"
+    />
+  </div>
+</Layout>

@@ -1,22 +1,29 @@
+---
+import { ClientRouter } from "astro:transitions";
+import "../styles/global.css";
+---
+
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Te adoro mi princesa</title>
+    <ClientRouter fallback="swap" />
+  </head>
+  <body
+    class="font-['Cherry Bomb One'] bg-gradient-to-br from-yellow-100 via-blue-100 to-purple-200 flex flex-col justify-center items-center min-h-screen w-full overflow-x-hidden py-12"
+  >
+    <slot />
+  </body>
 </html>
 
 <style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
+  html,
+  body {
+    margin: 0;
+    width: 100%;
+    /* height: 100%; Removed to allow scrolling */
+  }
 </style>

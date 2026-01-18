@@ -1,0 +1,10 @@
+---
+const { direction } = Astro.props;
+---
+
+<a 
+  href={direction} 
+  class="bg-gradient-to-r from-purple-500 to-indigo-600 hover:from-purple-600 hover:to-indigo-700 text-white w-16 h-16 flex items-center justify-center rounded-full shadow-lg hover:shadow-purple-400/50 transition-all active:scale-95 group"
+>
+  <span class="text-3xl group-hover:translate-x-1 transition-transform">&RightArrow;</span>
+</a>

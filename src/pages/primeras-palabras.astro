@@ -1,0 +1,71 @@
+---
+import NextButton from "../components/NextButton.astro";
+import TextSlot from "../components/TextSlot.astro";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout>
+  <div class="relative w-full max-w-4xl p-4 md:p-8">
+    <!-- Carta central -->
+    <main
+      class="relative bg-white/60 backdrop-blur-md rounded-3xl md:rounded-[3rem] p-6 sm:p-8 md:p-12 shadow-[0_0_40px_rgba(139,92,246,0.15)] border border-white/60 text-center space-y-6 z-10 mx-auto"
+    >
+      <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold text-purple-600 mb-4 drop-shadow-sm leading-tight">
+        Primero que todo...
+      </h1>
+
+      <TextSlot>
+        <p class="text-left bg-yellow-50/50 p-4 rounded-2xl">
+          Se que soy corto de palabras y que a veces parece que no te escucho;
+          pero la realidad preciosa es que <span class="text-purple-600 font-bold">sí, te escucho</span> y presto atención.
+          Sé que lo que estás viviendo en el partido está siendo muy difícil, y que a veces
+          sientes que no tienes más ganas de seguir soportando las actitudes de la gente.
+        </p>
+        
+        <p class="text-left bg-blue-50/50 p-4 rounded-2xl">
+          Soy consciente de que cada reunión es una mirada maluca, un comentario
+          fuera de lugar, indirectas muy directas y un sin fin de cosas que te hacen
+          sentir mal. Pero, <span class="text-blue-500 font-bold">mi niña bonita</span>, quiero que sepas que eres una persona
+          increíblemente fuerte y valiente. Admiro tu capacidad para enfrentar cada
+          día con una sonrisa, a pesar de las dificultades.
+        </p>
+      </TextSlot>
+
+      <div class="flex justify-center pt-4">
+        <NextButton direction="/segunda-parte" />
+      </div>
+    </main>
+
+    <!-- Elementos Decorativos Flotantes -->
+    
+    <!-- El girasol mantiene la transición de la página anterior -->
+    <img
+      transition:name="girasol"
+      src="/girasol.webp"
+      alt="Girasol"
+      class="absolute -top-8 left-0 sm:-top-12 sm:-left-4 md:-left-16 w-24 sm:w-32 md:w-48 drop-shadow-lg -rotate-12 z-20"
+    />
+
+    <!-- Kuromi asomandose -->
+    <img 
+      src="/Kuromi.png" 
+      class="absolute -bottom-8 right-0 sm:-bottom-8 sm:-right-4 md:-right-16 w-24 sm:w-32 md:w-48 z-20 rotate-12 drop-shadow-xl hover:scale-110 transition-transform duration-300 pointer-events-none" 
+      alt="Kuromi"
+    />
+    
+    <!-- Pompompurin arriba -->
+    <img 
+        src="/Pompompurin-PNG-Picture.png" 
+        class="absolute -top-16 right-4 sm:-top-20 sm:right-10 w-20 sm:w-24 md:w-32 z-0 opacity-60 blur-[1px] pointer-events-none" 
+        alt="Pompompurin decorativo"
+    />
+
+    <!-- Hello Kitty pequeña -->
+    <img 
+        src="/Cartoon-hello-kitty-clipart-PNG.png" 
+        class="absolute bottom-40 -left-6 sm:-left-10 w-16 sm:w-20 z-20 opacity-80 -rotate-45 hidden sm:block pointer-events-none" 
+        alt="Hello Kitty stiker"
+    />
+
+  </div>
+</Layout>
